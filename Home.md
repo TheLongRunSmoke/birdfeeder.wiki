@@ -43,3 +43,5 @@ sudo apt-get install realvnc-vnc-server realvnc-vnc-viewer
 3. Go to `/root/.vnc/config.d/vncserver-x11` and add `Authentication=VncAuth`.
 4. Set VNC password with `sudo vncpasswd -service`.
 
+## Build OpenCV
+Actual instruction was [here](https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/).
