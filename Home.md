@@ -22,8 +22,8 @@ ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=0
 update_config=1
 
 network={
-    ssid="ASUS"
-    psk="nyanyanya"
+    ssid="network SSID"
+    psk="network passkey"
     proto=RSN
     key_mgmt=WPA-PSK
     pairwise=CCMP
